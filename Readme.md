@@ -1,29 +1,35 @@
-# BMI Calculator - Flutter App
+# BMI Calculator
 
-This is a simple BMI (Body Mass Index) calculator app built using Flutter. The app allows users to calculate their BMI by entering their weight and height. It also provides a basic understanding of whether the user falls within a healthy BMI range.
+A Flutter app that calculates body mass index (BMI) from height and weight. The results screen shows the BMI value and category, and a separate information screen explains how BMI is calculated.
 
-The app is deployed on Firebase Hosting, and Device Preview is enabled to simulate various devices, screen sizes, and orientations directly in your browser to test how the app behaves on different devices.
+## Live Demo
 
-## Device Preview
-Experience the app live: [BMI_Calculator Live Preview](https://bmiwebapp-18869.web.app/)
+[Try BMI Calculator in your browser](https://bmiwebapp-18869.web.app/)
 
-## App Download
-Download the APK (Android): [BMI APK](https://github.com/knilesh2212/BMI_Calculator/raw/main/BMI.apk)
+## Android Download
 
+[Download the Android APK](https://github.com/knilesh2212/BMI_Calculator/raw/main/BMI.apk)
 
-## Features
+## How to Use
 
-- Input for weight and height.
-- Real-time BMI calculation.
-- Displays BMI category (e.g., Underweight, Normal, Overweight, Obese).
-- Clean and intuitive user interface.
-- Device Preview enabled for testing on various devices.
+1. Set your height in centimeters using the slider.
+2. Adjust your weight in kilograms.
+3. Tap **Calculate** to see your BMI and category. Tap **Re-Calculate** to return to the input screen.
 
-## Usage
+The app uses Device Preview to simulate different screen sizes and orientations in the browser.
 
-1. Enter your weight (in kilograms) and height (in meters).
-2. Tap the 'Calculate' button to get your BMI.
-3. The app will display your BMI and corresponding category.
+## Run Locally
 
-## Contribution
-Feel free to fork the repository and submit pull requests for improvements or new features. 
+With Flutter installed and Chrome available, run the following commands from the repository root.
+
+```bash
+cd bmi_app_v1
+flutter pub get
+flutter run -d chrome
+```
+
+## Built With
+
+- Flutter and Dart for the app
+- Device Preview for screen simulation
+- Firebase Hosting for the web preview
